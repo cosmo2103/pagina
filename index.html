@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Santa Fe - Página Interactiva</title>
+  <link rel="stylesheet" href="css.css">
+
+</head>
+<body>
+  <header>
+    <h1>⚽ Independiente Santa Fe ⚽</h1>
+    <p>Primer campeón del fútbol colombiano</p>
+  </header>
+
+  <nav>
+    <a href="#historia">Historia</a>
+    <a href="#titulos">Títulos</a>
+    <a href="#jugadores">Jugadores</a>
+  </nav>
+
+  <div class="container">
+    <div class="caja" id="historia">
+      <h2>Historia</h2>
+      <p>
+      ndependiente Santa Fe es un club de fútbol colombiano fundado el 28 de febrero de 1941 en Bogotá.
+       Es considerado uno de los equipos más importantes y tradicionales del país, reconocido por haber sido el primer campeón del fútbol profesional colombiano en 1948.
+
+Su apodo más conocido es "El León", en honor a su garra y espíritu combativo. Sus colores oficiales son el rojo y el blanco, que representan pasión, fuerza y pureza.
+
+A lo largo de su historia, Santa Fe ha vivido épocas doradas y otras de dificultad, pero siempre se ha mantenido como uno de los clubes más representativos de Colombia.
+      </p>
+    </div>
+
+    <div class="caja" id="titulos">
+      <h2>Títulos</h2>
+      <ul>
+        <li>10 Ligas Colombianas</li>
+        <li>4 Superligas de Colombia</li>
+        <li>1 Copa Sudamericana (2015)</li>
+        <li>1 Copa Suruga Bank (2016)</li>
+        <li>2 Copa Colombia</li>
+      </ul>
+      <img src="imagenes/descarga.jfif" alt="">
+    </div>
+
+    <div class="caja" id="jugadores">
+      <h2>Jugadores Históricos</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+          <th>Jugador</th>
+          <th>Posición</th>
+          <th>Época</th>
+        </tr>
+        <tr>
+          <td>Ómar Pérez</td>
+          <td>Mediocampista</td>
+          <td>2009 - 2017</td>
+        </tr>
+        <tr>
+          <td>Alfonso Cañón</td>
+          <td>Delantero</td>
+          <td>1960s - 1970s</td>
+        </tr>
+        <tr>
+          <td>Óscar Córdoba</td>
+          <td>Portero</td>
+          <td>1990s</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="caja">
+      <h2>Interactividad</h2>
+      <p id="mensaje">Haz clic en el botón para ver un mensaje motivador.</p>
+      <button onclick="mostrarMensaje()">Motivar</button>
+    </div>
+  </div>
+
+  <footer>
+    <p> Santa Fe © 2025</p>
+  </footer>
+
+  <script>
+    function mostrarMensaje() {
+      document.getElementById("mensaje").innerText = 
+        "¡Vamos León! 🦁 Santa Fe es pasión, tradición y gloria.";
+    }
+    <link rel="stylesheet" href="java.js">
+</body>
+</html>
